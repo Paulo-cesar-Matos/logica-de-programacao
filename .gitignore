@@ -1,7 +1,10 @@
-.obsidian
-.venv
-.idea
-\oracleJdk-27
-\__pycache__
-..vs
-..vscode
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+/venv/
+/.venv/
+.env
+
+# VS Code
+/.vscode/
