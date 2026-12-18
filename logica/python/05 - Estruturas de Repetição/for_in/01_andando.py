@@ -6,4 +6,4 @@ if resposta.lower() == "s":
         print(f"Andando os passos {i + 1}")
         time.sleep(1)
 else:
-    print("Seu alajado >:-(")
+    print(":-(")

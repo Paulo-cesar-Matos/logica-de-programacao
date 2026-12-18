@@ -13,4 +13,4 @@ elif depende in [8-25]:
 else:
     nsal = salario + (salario * 80/100)
 
-print(f"O novo salário de {nome} será de R${salario:.2f}. Mas o colaboardor deveria colocar todo mundo pra fora de casa pra criarem vergonha na cara e irem trabalhar...")
+print(f"O novo salário de {nome} será de R${salario:.2f}.")

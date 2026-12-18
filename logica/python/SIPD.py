@@ -5,17 +5,19 @@ import turtle
 import subprocess
 import os
 import tkinter as tk
+import cv2
 
 # variaveis do six tema
 #Redes
 instagram = "https://www.instagram.com/oliveiramatosp15/"
 facebook = "https://www.facebook.com/profile.php?id=100080909483358"
 linkedin = "https://www.linkedin.com/in/paulo-c%C3%A9sar-matos-658324315/?isSelfProfile=true"
+github = "https://github.com/Paulo-cesar-Matos"
 
 # rickroll 
-# (C) 
-rickroll = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
-# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+# (C) Rick Astley
+rickroll_url = "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+rickroll_video = os.path.join(os.path.dirname(os.path.abspath(__file__)), "midias", "videos", "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster) [v2].mp4")
 
 # Houseparty
 houseparty_url = "https://www.youtube.com/watch?v=4lQDepOPeiE"
@@ -27,9 +29,11 @@ pergunta = "https://dontpad.com/nao-sei"
 cat_slap = "https://youtu.be/iym4Y88-a8E?si=nhBxPPms-mDb0wNr"
 
 # exec_tudo - abre todos os exercícios de script
+# trava o pc
 exec_tudo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "powershell", "exec-tudo.ps1")
 
 # spiderman_theme
+
 spiderman_theme = "https://youtu.be/RWa6YaPH4jY?si=Akbd1XLcCWmOfET8&t=74"
 
 # executaveis
@@ -90,7 +94,28 @@ while True:
         print("Me acha aí agora kkkk")
         
     elif teclado == '2':
-        abrir_navegador(rickroll)
+        video = cv2.VideoCapture(rickroll_video)
+
+        if not video.isOpened():
+            print(f"Não foi possível abrir o vídeo: {rickroll_video}")
+            continue
+
+        # calcula o tempo entre frames para o vídeo rodar na velocidade certa
+        fps = video.get(cv2.CAP_PROP_FPS) or 30
+        delay = int(1000 / fps)
+
+        while video.isOpened():
+            ret, frame = video.read()
+            if not ret:
+                break
+            # o vídeo é 4K, então reduz pra caber na tela
+            frame = cv2.resize(frame, (1280, 720))
+            cv2.imshow("Voce foi rickrollado", frame)
+            if cv2.waitKey(delay) & 0xFF == ord('q'):
+                break
+
+        video.release()
+        cv2.destroyAllWindows()
         
     elif teclado == '3':
         abrir_navegador(houseparty_url)

@@ -22,4 +22,4 @@ for i in range(1, 6):
     input("\nPressione Enter para contunuar...")
 limpar_tela()
 exibir_tela()
-print(f"{pesadao} tem {mai}kg e é mt mais pesado q seu pai kkkkk")
+print(f"{pesadao} tem {mai}kg")

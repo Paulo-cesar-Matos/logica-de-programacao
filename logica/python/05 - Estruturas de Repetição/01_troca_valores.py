@@ -3,15 +3,14 @@ cont = int(input("Escolha um valor para a contagem "))
 cont2 = cont
 inicio = 1
 while inicio <= cont:
-    print(f"Toma mais {inicio}")
+    print(f"{inicio}")
     inicio += 1
     time.sleep(1)
-print("Todo cuspido")
+print("Foi tudo")
 time.sleep(3)
 while cont2 > 0:
-    print(f"Chupando o cuspe {cont2}")
+    print(f"voltando {cont2}")
     cont2 -= 1
     time.sleep(1)
-print("Chupei tudo")
-print("Ahhh")
+print("terminou tudo tudo")
 time.sleep(1)

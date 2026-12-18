@@ -1,77 +1,81 @@
 # 🐍 Aprendendo Python - Lógica de Programação e Algoritmos
 
-Repositório organizado com os exercícios práticos e teóricos do curso de Algoritmos e Lógica de Programação, adaptados para Python.
+Exercícios práticos e teóricos do curso de Algoritmos e Lógica de Programação, feitos em Python.
 
 ---
 
 ## 🗂️ Estrutura das Categorias
 
 ### [01 - Introdução a Algoritmos](./01%20-%20Introdu%C3%A7%C3%A3o%20a%20Algoritmos/)
-Fundamentos conceituais, lógica de programação, sequenciamento e formas de representação.
+Fundamentos conceituais: o que é um algoritmo, sequenciamento e formas de representação.
 
 ### [02 - Primeiro Algoritmo](./02%20-%20Primeiro%20Algoritmo/)
-Primeiro contato com a linguagem Python, saída de dados e variáveis básicas.
-- [`01. primeiro.py`](./02%20-%20Primeiro%20Algoritmo/01.%20primeiro.py) - Exibição no console e variáveis.
+Primeiro contato com Python: saída de dados e variáveis.
+- [`01_primeiro.py`](./02%20-%20Primeiro%20Algoritmo/01_primeiro.py) - Primeiro algoritmo: criação de variável de texto e testes com a função `print()`.
 
 ### [03 - Comandos de Entrada e Operadores](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/)
-Entrada de dados com `input()`, conversão de tipos, operadores aritméticos, relacionais, lógicos e funções da biblioteca `math`.
-- [`02. atribuicoes.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/02.%20atribuicoes.py) - Interpolação de texto e entrada do usuário.
-- [`02. dolares.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/02.%20dolares.py) - Conversão cambial de Reais para Dólares.
-- [`03. conversor-temp-c-f.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/03.%20conversor-temp-c-f.py) - Conversor de temperatura (Fahrenheit para Celsius).
-- [`03. somas.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/03.%20somas.py) - Entrada e soma de números.
-- [`04. haddad.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/04.%20haddad.py) - Cálculo de imposto de 60%.
-- [`04. media.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/04.%20media.py) - Cálculo de média e precedência de parênteses.
-- [`05. emprestimo.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/05.%20emprestimo.py) - Cálculo de parcelas de empréstimo com juros.
-- [`05. funcao_aritmetica.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/05.%20funcao_aritmetica.py) - Funções matemáticas e trigonometria (`math`).
-- [`06. maior_menor_que.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/06.%20maior_menor_que.py) - Operadores relacionais.
-- [`07. p_e_q.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/07.%20p_e_q.py) - Expressões booleanas e operadores lógicos.
-- [`08. triangulos.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/08.%20triangulos.py) - Condições de existência e tipos de triângulo.
+Entrada com `input()`, conversão de tipos, operadores aritméticos, relacionais e lógicos, e a biblioteca `math`.
+- [`01_atribuicoes.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/01_atribuicoes.py) - Leitura do nome do usuário com `input()` e formatação de texto com f-strings.
+- [`02_dolares.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/02_dolares.py) - Conversão de Reais para Dólares com divisão e formatação `:.2f`.
+- [`03_conversor_temp_c_f.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/03_conversor_temp_c_f.py) - Conversão de temperatura de Fahrenheit para Celsius.
+- [`04_calculo_imposto.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/04_calculo_imposto.py) - Cálculo de imposto de 60% sobre o valor de uma compra.
+- [`05_emprestimo.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/05_emprestimo.py) - Cálculo de juros de 20% e divisão em parcelas de um empréstimo.
+- [`06_funcao_aritmetica.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/06_funcao_aritmetica.py) - Funções aritméticas (`abs`, `pow`, `sqrt`, trigonometria com `math`).
+- [`07_maior_menor_que.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/07_maior_menor_que.py) - Comparações relacionais completas entre dois números inteiros.
+- [`08_p_e_q.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/08_p_e_q.py) - Expressões lógicas booleanas com `or` e comparações relacionais.
+- [`09_triangulos.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/09_triangulos.py) - Existência e classificação de triângulos (equilátero, escaleno, isósceles) só com operadores lógicos.
+- [`10_media.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/10_media.py) - Cálculo de média mostrando a diferença que os parênteses fazem na precedência.
+- [`11_somas.py`](./03%20-%20Comandos%20de%20Entrada%20e%20Operadores/11_somas.py) - Soma de dois valores lidos com `input()` (sem conversão, os textos são concatenados).
 
 ### [04 - Estruturas Condicionais](./04%20-%20Estruturas%20Condicionais/)
 Desvios condicionais simples, compostos, aninhados e `match / case`.
-- [`01. idade.py`](./04%20-%20Estruturas%20Condicionais/01.%20idade.py) - Verificação de maioridade.
-- [`0111. eq_seg_grau.py`](./04%20-%20Estruturas%20Condicionais/0111.%20eq_seg_grau.py) - Equação do 2º grau e análise de raízes.
-- [`02. par_impar.py`](./04%20-%20Estruturas%20Condicionais/02.%20par_impar.py) - Identificação de número par ou ímpar.
-- [`03. imc.py`](./04%20-%20Estruturas%20Condicionais/03.%20imc.py) - Cálculo e faixas do Índice de Massa Corporal.
-- [`04. apto-a-direcao.py`](./04%20-%20Estruturas%20Condicionais/04.%20apto-a-direcao.py) - Aptidão para carteira de motorista.
-- [`05. notas.py`](./04%20-%20Estruturas%20Condicionais/05.%20notas.py) - Média com aprovação, recuperação e reprovação.
-- [`06. ir para bangladesh.py`](./04%20-%20Estruturas%20Condicionais/06.%20ir%20para%20bangladesh.py) - Condições orçamentárias encadeadas.
-- [`11. crianca_esperanca.py`](./04%20-%20Estruturas%20Condicionais/11.%20crianca_esperanca.py) - Menu de opções de doação.
-- [`12. Funcionaris.py`](./04%20-%20Estruturas%20Condicionais/12.%20Funcionaris.py) - Reajuste salarial por quantidade de dependentes.
-- [`13. desempenho_aluno.py`](./04%20-%20Estruturas%20Condicionais/13.%20desempenho_aluno.py) - Conceitos de rendimento escolar de A a F.
-- [`14. Futebol 2009.py`](./04%20-%20Estruturas%20Condicionais/14.%20Futebol%202009.py) - Análise de placar de jogo com `match / case`.
-- [`17. haddad 4x.py`](./04%20-%20Estruturas%20Condicionais/17.%20haddad%204x.py) - Verificação condicional de imposto.
+- [`01_idade.py`](./04%20-%20Estruturas%20Condicionais/01_idade.py) - Cálculo da idade e verificação de maioridade (`if`).
+- [`02_par_impar.py`](./04%20-%20Estruturas%20Condicionais/02_par_impar.py) - Verificação de número PAR ou ÍMPAR com o operador de resto (`%`).
+- [`03_imc.py`](./04%20-%20Estruturas%20Condicionais/03_imc.py) - Cálculo do IMC e classificação nas faixas de peso (`if / elif`).
+- [`04_apto_a_direcao.py`](./04%20-%20Estruturas%20Condicionais/04_apto_a_direcao.py) - Verificação de idade mínima para tirar a carteira de motorista.
+- [`05_notas.py`](./04%20-%20Estruturas%20Condicionais/05_notas.py) - Média de notas com situação: aprovado, recuperação ou reprovado.
+- [`06_viagem_bangladesh.py`](./04%20-%20Estruturas%20Condicionais/06_viagem_bangladesh.py) - Condições encadeadas por faixa de dinheiro (`if / elif / else`).
+- [`07_crianca_esperanca.py`](./04%20-%20Estruturas%20Condicionais/07_crianca_esperanca.py) - Menu de doações com leitura de tecla via `msvcrt`.
+- [`08_funcionarios.py`](./04%20-%20Estruturas%20Condicionais/08_funcionarios.py) - Reajuste salarial de acordo com o número de dependentes.
+- [`09_desempenho_aluno.py`](./04%20-%20Estruturas%20Condicionais/09_desempenho_aluno.py) - Conversão da média em conceito de desempenho (A a F).
+- [`10_placar_futebol.py`](./04%20-%20Estruturas%20Condicionais/10_placar_futebol.py) - Diferença de gols e resultado da partida com `match / case`.
+- [`11_imposto_4x.py`](./04%20-%20Estruturas%20Condicionais/11_imposto_4x.py) - Cálculo condicional de imposto sobre uma compra.
 
 ### [05 - Estruturas de Repetição](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/)
-Laços de repetição com `while` e `for` (`range()`).
-- [`09. andando.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/09.%20andando.py) - Laço `for` com contagem de passos.
-- [`15. troca troca ( ͡° ͜ʖ ͡°).py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/15.%20troca%20troca%20%28%20%CD%A1%C2%B0%20%CD%9C%CA%96%20%CD%A1%C2%B0%29.py) - Contagem crescente e decrescente com `while`.
-- [`16. somador_tamanho.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/16.%20somador_tamanho.py) - Somador e detecção do maior valor inserido.
-- [`18. dolares x4.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/18.%20dolares%20x4.py) - Conversões cambiais repetidas com contador.
-- [`19. contador.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/19.%20contador.py) - Contador progressivo e regressivo dinâmico.
-- [`20. kbsa de sibola.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/20.%20kbsa%20de%20sibola.py) - Turma de alunos com apuração da melhor nota.
-- [`21. somador.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/21.%20somador.py) - Somador numérico com quantidade definida pelo usuário.
-- [`22. bol.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/22.%20bol.py) - Tabuada com repetições configuráveis.
-- [`23. negativos.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/23.%20negativos.py) - Contagem de valores negativos inseridos.
-- [`24. fatoral.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/24.%20fatoral.py) - Cálculo de fatorial com laço `while`.
-- [`25. procurando o meu primo.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/25.%20procurando%20o%20meu%20primo.py) - Identificação de número primo com laço de divisão.
-- [`26. for fim.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/26.%20for%20fim.py) - Laço `for` com `range()` e somatório.
-- [`tela_hack.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/tela_hack.py) - Loop infinito (`while True`) com caracteres aleatórios.
+Laços `while` e `for` com `range()`. Os exemplos com `for` ficam na subpasta `for_in/`.
+- [`01_troca_valores.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/01_troca_valores.py) - Contagem progressiva e regressiva com dois laços `while`.
+- [`02_cabeca_de_cebola.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/02_cabeca_de_cebola.py) - Leitura das notas de uma turma e identificação do melhor aluno.
+- [`03_negativos.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/03_negativos.py) - Contagem de quantos números negativos foram digitados.
+- [`04_fatorial.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/04_fatorial.py) - Cálculo do fatorial de um número com `while`.
+- [`05_numero_primo.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/05_numero_primo.py) - Contagem de divisores para verificar se um número é primo.
+- [`06_somador_tamanho.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/06_somador_tamanho.py) - Soma de 5 valores e identificação do maior deles.
+- [`07_booleano.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/07_booleano.py) - Tabuada com quantidade de repetições definida pelo usuário.
+- [`08_dolares_x4.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/08_dolares_x4.py) - Várias conversões de Reais para Dólares usando contador.
+- [`09_contador.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/09_contador.py) - Contador progressivo ou regressivo conforme início e fim informados.
+- [`10_somador.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/10_somador.py) - Somador com quantidade de termos definida pelo usuário.
+- [`11_repete.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/11_repete.py) - Laço `while True` com `continue` e `break`: repita a frase até errar.
+- [`for_in/01_andando.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/for_in/01_andando.py) - Simulação de passos com `for` e `time.sleep()`.
+- [`for_in/02_for_fim.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/for_in/02_for_fim.py) - Tabuada e somatório de um intervalo com `for` e `range()`.
+- [`for_in/03_zero_e_10.py`](./05%20-%20Estruturas%20de%20Repeti%C3%A7%C3%A3o/for_in/03_zero_e_10.py) - Conta valores entre 0 e 10 e soma os ímpares desse intervalo.
 
 ### [06 - Procedimentos](./06%20-%20Procedimentos/)
-Sub-rotinas que executam instruções sem retorno de valor (`void`). *Módulo reservado para próximos exercícios.*
+Sub-rotinas com `def` que executam instruções sem devolver valor.
+- [`01_maior_peso.py`](./06%20-%20Procedimentos/01_maior_peso.py) - Detector do mais pesado entre 5 pessoas, com procedimentos para limpar e desenhar a tela.
 
 ### [07 - Funções](./07%20-%20Fun%C3%A7%C3%B5es/)
-Rotinas com retorno de valor via `return`. *Módulo reservado para próximos exercícios.*
+Rotinas que devolvem um valor com `return`. *Módulo reservado para os próximos exercícios.*
 
 ### [08 - Vetores](./08%20-%20Vetores/)
-Variáveis compostas homogêneas unidimensionais (listas/arrays). *Módulo reservado para próximos exercícios.*
+Variáveis compostas unidimensionais (listas). *Módulo reservado para os próximos exercícios.*
 
 ### [09 - Matrizes](./09%20-%20Matrizes/)
-Variáveis compostas homogêneas bidimensionais (matrizes/linhas e colunas). *Módulo reservado para próximos exercícios.*
+Variáveis compostas bidimensionais (listas de listas). *Módulo reservado para os próximos exercícios.*
 
 ---
 
-## 🛠️ Hubs e Scripts Utilitários
-- [`10. SIPD.py`](./10.%20SIPD.py): **Sistema Integrado de Preguiça e Desprezo (SIPD)** - Menu interativo integrado com funções, automações e animações.
-- [`reste.py`](./reste.py): Teste gráfico de janela flutuante com Tkinter e [`teste.gif`](./teste.gif).
+## 🛠️ Scripts Avulsos
+- [`SIPD.py`](./SIPD.py): **Sistema Integrado de Preguiça e Desprezo (SIPD)** - menu interativo com atalhos, automações e animações. Usa os vídeos da pasta [`midias/`](./midias/) e precisa do OpenCV (`pip install opencv-python`).
+- [`eq_seg_grau.py`](./eq_seg_grau.py): equação do 2º grau, com cálculo do delta e das raízes reais.
+- [`tela_hack.py`](./tela_hack.py): laço infinito (`while True`) que enche o terminal de caracteres aleatórios; pare com `Ctrl+C`.
+- [`teste_rapido.py`](./teste_rapido.py): teste de reprodução de som do Windows com `winsound`.
+- [`teste.gif`](./teste.gif): GIF usado nos testes gráficos.

@@ -15,5 +15,7 @@ Sub-rotinas e rotinas em Python que realizam ações sem retornar um valor expl�
 - **Passagem de Parâmetros:** Passagem de dados para o procedimento através de parâmetros/argumentos.
 - **Diferença entre Procedimento e Função:** Enquanto o procedimento apenas executa um conjunto de instruções (geralmente gerando efeitos colaterais, como impressões na tela ou modificações de estado), uma função calcula e retorna um valor via `return`.
 
----
-> *Nota: Pasta reservada para os exercícios do Módulo 12 (Procedimentos).*
+## 📁 Scripts Nesta Categoria
+| Arquivo | Descrição |
+| :--- | :--- |
+| [`01_maior_peso.py`](./01_maior_peso.py) | Detector do mais pesado entre 5 pessoas, com procedimentos para limpar e desenhar a tela. |

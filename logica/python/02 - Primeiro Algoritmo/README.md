@@ -10,4 +10,4 @@ Primeiro contato com a linguagem Python, saída de dados e manipulação inicial
 ## 📁 Scripts Nesta Categoria
 | Arquivo | Descrição |
 | :--- | :--- |
-| [`01. primeiro.py`](./01.%20primeiro.py) | Primeiro algoritmo: criação de variável textual e testes com a função `print()`. |
+| [`01_primeiro.py`](./01_primeiro.py) | Primeiro algoritmo: criação de variável de texto e testes com a função `print()`. |

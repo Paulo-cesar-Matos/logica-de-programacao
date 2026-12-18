@@ -14,14 +14,14 @@ Leitura de dados informados pelo usuário, conversão de tipos de dados (casting
 ## 📁 Scripts Nesta Categoria
 | Arquivo | Descrição |
 | :--- | :--- |
-| [`02. atribuicoes.py`](./02.%20atribuicoes.py) | Leitura do nome do usuário via `input()` e formatação de texto com f-strings. |
-| [`02. dolares.py`](./02.%20dolares.py) | Conversão de moedas (Reais para Dólares) utilizando divisão aritmética. |
-| [`03. conversor-temp-c-f.py`](./03.%20conversor-temp-c-f.py) | Conversão de temperatura Fahrenheit para Celsius com fórmula matemática. |
-| [`03. somas.py`](./03.%20somas.py) | Entrada de dados e soma entre valores. |
-| [`04. haddad.py`](./04.%20haddad.py) | Cálculo aritmético de porcentagem de imposto (60%). |
-| [`04. media.py`](./04.%20media.py) | Cálculo da média aritmética demonstrando a precedência dos parênteses. |
-| [`05. emprestimo.py`](./05.%20emprestimo.py) | Cálculo de juros de 20% e divisão de parcelas de um empréstimo. |
-| [`05. funcao_aritmetica.py`](./05.%20funcao_aritmetica.py) | Aplicação de funções aritméticas (`abs`, `pow`, `sqrt`, trigonometria com `math`). |
-| [`06. maior_menor_que.py`](./06.%20maior_menor_que.py) | Comparações relacionais completas entre dois números inteiros. |
-| [`07. p_e_q.py`](./07.%20p_e_q.py) | Expressões lógicas booleanas com `or` e comparações relacionais. |
-| [`08. triangulos.py`](./08.%20triangulos.py) | Teste de existência de triângulo e classificação (Equilátero, Escaleno, Isósceles) puramente com operadores lógicos. |
+| [`01_atribuicoes.py`](./01_atribuicoes.py) | Leitura do nome do usuário com `input()` e formatação de texto com f-strings. |
+| [`02_dolares.py`](./02_dolares.py) | Conversão de Reais para Dólares com divisão e formatação `:.2f`. |
+| [`03_conversor_temp_c_f.py`](./03_conversor_temp_c_f.py) | Conversão de temperatura de Fahrenheit para Celsius. |
+| [`04_calculo_imposto.py`](./04_calculo_imposto.py) | Cálculo de imposto de 60% sobre o valor de uma compra. |
+| [`05_emprestimo.py`](./05_emprestimo.py) | Cálculo de juros de 20% e divisão em parcelas de um empréstimo. |
+| [`06_funcao_aritmetica.py`](./06_funcao_aritmetica.py) | Funções aritméticas (`abs`, `pow`, `sqrt`, trigonometria com `math`). |
+| [`07_maior_menor_que.py`](./07_maior_menor_que.py) | Comparações relacionais completas entre dois números inteiros. |
+| [`08_p_e_q.py`](./08_p_e_q.py) | Expressões lógicas booleanas com `or` e comparações relacionais. |
+| [`09_triangulos.py`](./09_triangulos.py) | Existência e classificação de triângulos (equilátero, escaleno, isósceles) só com operadores lógicos. |
+| [`10_media.py`](./10_media.py) | Cálculo de média mostrando a diferença que os parênteses fazem na precedência. |
+| [`11_somas.py`](./11_somas.py) | Soma de dois valores lidos com `input()` (sem conversão, os textos são concatenados). |
